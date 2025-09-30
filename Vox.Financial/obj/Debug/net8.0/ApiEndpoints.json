@@ -1,0 +1,393 @@
+[
+  {
+    "ContainingType": "Vox.Financial.API.Controllers.ClientController",
+    "Method": "FindCustomerSummary",
+    "RelativePath": "api/clientes/{cpfCnpj}/resumo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "x-correlation-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "x-idempotency-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Token",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "cpfCnpj",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Vox.Financial.Domain.Responses.ResumoClienteResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Vox.Financial.API.Controllers.ContractController",
+    "Method": "PostContracts",
+    "RelativePath": "api/contratos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "x-correlation-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "x-idempotency-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Token",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ContratoId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClienteCpfCnpj",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ValorTotal",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "TaxaMensal",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "PrazoMeses",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "DataVencimentoPrimeiraParcela",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "TipoVeiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CondicaoVeiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Vox.Financial.Domain.Responses.PadraoResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Vox.Financial.API.Controllers.ContractController",
+    "Method": "GetContracts",
+    "RelativePath": "api/contratos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "x-correlation-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "x-idempotency-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Token",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ContratoId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClienteCpfCnpj",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ValorTotal",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "TaxaMensal",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "PrazoMeses",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "DataVencimentoPrimeiraParcela",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "TipoVeiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CondicaoVeiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Vox.Financial.Domain.Responses.ContratoFinanciamentoResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Vox.Financial.API.Controllers.ContractController",
+    "Method": "DeleteContracts",
+    "RelativePath": "api/contratos",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "x-correlation-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "x-idempotency-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Token",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ContratoId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "ClienteCpfCnpj",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "ValorTotal",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "TaxaMensal",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "PrazoMeses",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "DataVencimentoPrimeiraParcela",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "TipoVeiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "CondicaoVeiculo",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Vox.Financial.Domain.Responses.PadraoResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Vox.Financial.API.Controllers.ContractController",
+    "Method": "PostContracts",
+    "RelativePath": "api/contratos/{id}/pagamentos",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "x-correlation-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "x-idempotency-id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Token",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Vox.Financial.Domain.Responses.PadraoResponse",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 400
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 404
+      }
+    ]
+  },
+  {
+    "ContainingType": "Vox.Financial.API.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Vox.Financial.WeatherForecast, Vox.Financial.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
