@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vox.Financial.API", "Vox.Financial\Vox.Financial.API.csproj", "{E93DBEBB-5104-4816-9FEA-FCD3016D73D5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vox.Financial.Domain", "Vix.Financial.Domain\Vox.Financial.Domain.csproj", "{A7525678-B0A9-45B7-8BDC-BCCADC93696F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vox.Financial.Infrastructure", "Vox.Financial.Infrastructure\Vox.Financial.Infrastructure.csproj", "{F6F60616-350C-45BE-BC50-1633AD0670B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vox.Financial.Service", "Vox.Financial.Service\Vox.Financial.Service.csproj", "{0B1725D9-BEE0-41E7-BDBA-663BED9EED09}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E93DBEBB-5104-4816-9FEA-FCD3016D73D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E93DBEBB-5104-4816-9FEA-FCD3016D73D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E93DBEBB-5104-4816-9FEA-FCD3016D73D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E93DBEBB-5104-4816-9FEA-FCD3016D73D5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7525678-B0A9-45B7-8BDC-BCCADC93696F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7525678-B0A9-45B7-8BDC-BCCADC93696F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7525678-B0A9-45B7-8BDC-BCCADC93696F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7525678-B0A9-45B7-8BDC-BCCADC93696F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6F60616-350C-45BE-BC50-1633AD0670B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6F60616-350C-45BE-BC50-1633AD0670B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6F60616-350C-45BE-BC50-1633AD0670B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6F60616-350C-45BE-BC50-1633AD0670B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B1725D9-BEE0-41E7-BDBA-663BED9EED09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B1725D9-BEE0-41E7-BDBA-663BED9EED09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B1725D9-BEE0-41E7-BDBA-663BED9EED09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B1725D9-BEE0-41E7-BDBA-663BED9EED09}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E93DBEBB-5104-4816-9FEA-FCD3016D73D5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{A7525678-B0A9-45B7-8BDC-BCCADC93696F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{F6F60616-350C-45BE-BC50-1633AD0670B4} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{0B1725D9-BEE0-41E7-BDBA-663BED9EED09} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ACB2273D-A11A-47B9-983B-ED9FF1681088}
+	EndGlobalSection
+EndGlobal

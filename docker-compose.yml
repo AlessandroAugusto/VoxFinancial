@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  app:
+    image: vox.financial.api
+    build:
+      context: . 
+      dockerfile: Dockerfile 
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/app
+    depends_on:
+      - banco
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+
+  db:
+    image: postgres:13
+    restart: always
+    environment:
+      POSTGRES_USER: usuario_banco
+      POSTGRES_PASSWORD: minha_senha_secreta
+      POSTGRES_DB: meu_banco_de_dados
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
