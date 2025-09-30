@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "dgSpecHash": "LzydJfmhQ2s=",
+  "success": true,
+  "projectFilePath": "C:\\temp\\pessoal\\projetos\\Vox.Financial\\Vox.Financial.Service\\Vox.Financial.Service.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\adea\\.nuget\\packages\\microsoft.aspnetcore.http.abstractions\\2.3.0\\microsoft.aspnetcore.http.abstractions.2.3.0.nupkg.sha512",
+    "C:\\Users\\adea\\.nuget\\packages\\microsoft.aspnetcore.http.features\\2.3.0\\microsoft.aspnetcore.http.features.2.3.0.nupkg.sha512",
+    "C:\\Users\\adea\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\adea\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.9\\microsoft.extensions.logging.abstractions.9.0.9.nupkg.sha512",
+    "C:\\Users\\adea\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "C:\\Users\\adea\\.nuget\\packages\\system.diagnostics.diagnosticsource\\9.0.9\\system.diagnostics.diagnosticsource.9.0.9.nupkg.sha512",
+    "C:\\Users\\adea\\.nuget\\packages\\system.text.encodings.web\\8.0.0\\system.text.encodings.web.8.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://atf.local/artifactory/api/nuget/v3/nuget-virtual.",
+      "projectPath": "C:\\temp\\pessoal\\projetos\\Vox.Financial\\Vox.Financial.Service\\Vox.Financial.Service.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\temp\\pessoal\\projetos\\Vox.Financial\\Vox.Financial.Service\\Vox.Financial.Service.csproj",
+      "targetGraphs": []
+    },
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://atf.local/artifactory/api/nuget/v3/nuget-virtual/index.json.",
+      "projectPath": "C:\\temp\\pessoal\\projetos\\Vox.Financial\\Vox.Financial.Service\\Vox.Financial.Service.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\temp\\pessoal\\projetos\\Vox.Financial\\Vox.Financial.Service\\Vox.Financial.Service.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

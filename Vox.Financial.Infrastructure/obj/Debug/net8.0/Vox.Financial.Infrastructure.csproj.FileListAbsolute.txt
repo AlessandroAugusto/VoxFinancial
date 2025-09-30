@@ -1,0 +1,15 @@
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\bin\Debug\net8.0\Vox.Financial.Infrastructure.deps.json
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\bin\Debug\net8.0\Vox.Financial.Infrastructure.dll
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\bin\Debug\net8.0\Vox.Financial.Infrastructure.pdb
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\bin\Debug\net8.0\Vox.Financial.Domain.dll
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\bin\Debug\net8.0\Vox.Financial.Domain.pdb
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\Vox.Financial.Infrastructure.csproj.AssemblyReference.cache
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\Vox.Financial.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\Vox.Financial.Infrastructure.AssemblyInfoInputs.cache
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\Vox.Financial.Infrastructure.AssemblyInfo.cs
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\Vox.Financial.Infrastructure.csproj.CoreCompileInputs.cache
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\Vox.Fina.3C3C5907.Up2Date
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\Vox.Financial.Infrastructure.dll
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\refint\Vox.Financial.Infrastructure.dll
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\Vox.Financial.Infrastructure.pdb
+C:\temp\pessoal\projetos\Vox.Financial\Vox.Financial.Infrastructure\obj\Debug\net8.0\ref\Vox.Financial.Infrastructure.dll
