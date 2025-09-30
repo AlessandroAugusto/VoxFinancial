@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Vox.Financial.Domain/1.0.0": {
+        "runtime": {
+          "Vox.Financial.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Vox.Financial.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
